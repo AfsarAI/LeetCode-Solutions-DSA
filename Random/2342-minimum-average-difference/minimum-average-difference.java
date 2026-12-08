@@ -9,24 +9,20 @@ class Solution {
         long leftSum = 0;
         long minDiff = Long.MAX_VALUE;
         int ans = 0;
-
         for (int i = 0; i < n; i++) {
             leftSum += nums[i];
             long leftAvg = leftSum / (i + 1);
-
             long rightAvg = 0;
             if (i != n - 1) {
                 long rightSum = totalSum - leftSum;
                 rightAvg = rightSum / (n - i - 1);
             }
-
             long absDiff = Math.abs(leftAvg - rightAvg);
             if (absDiff < minDiff) {
                 minDiff = absDiff;
                 ans = i;
             }
         }
-
         return ans;
     }
 }
