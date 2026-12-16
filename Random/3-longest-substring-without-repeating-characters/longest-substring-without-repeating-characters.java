@@ -1,7 +1,7 @@
 class Solution {
     public int lengthOfLongestSubstring(String s) {
         int n = s.length();
-        if(n == 1) return 1;
+        // if(n == 1) return 1;
         HashMap<Character, Integer> map = new HashMap<>();
 
         int left = 0;
