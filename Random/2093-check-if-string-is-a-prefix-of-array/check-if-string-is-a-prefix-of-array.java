@@ -16,6 +16,7 @@ class Solution {
             }
 
             if(i == m && k == lenSW) return true;
+            else if(i == m && k < lenSW) return false;
         }
         
         return false;
